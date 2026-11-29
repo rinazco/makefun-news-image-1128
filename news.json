@@ -1,0 +1,82 @@
+{
+ "accent": [
+  255,
+  176,
+  32
+ ],
+ "date_label": "28 NOV 2026",
+ "lead": {
+  "body": "At risk of losing power, Prime Minister Benjamin Netanyahu said he would temporarily relinquish the premiership in a unity government led first by former military chief Gadi Eisenkot - the latest sign an opposition-backed coalition may be close to ousting him.",
+  "color": [
+   255,
+   176,
+   32
+  ],
+  "headline": "Netanyahu offers to hand power first to rival Eisenkot in unity deal",
+  "place": "JERUSALEM, ISRAEL",
+  "tag": "Politics"
+ },
+ "lead_stat": {
+  "big": "162 drones",
+  "small": "reported shot at / intercepted over Ukraine overnight"
+ },
+ "sources": "Reuters news schedule (28 Nov 2026) and The Hear global news archive, 28 Nov 2026.",
+ "stories": [
+  {
+   "body": "US forces disabled a Palau-flagged vessel accused of trying to slip through the naval blockade of Iran, Central Command said.",
+   "color": [
+    255,
+    107,
+    107
+   ],
+   "headline": "US disables ship accused of running Iran blockade",
+   "place": "GULF OF OMAN",
+   "tag": "Conflict"
+  },
+  {
+   "body": "Air defences faced 162 incoming drones overnight; rescue work in Nizhyn ended with seven dead.",
+   "color": [
+    255,
+    140,
+    66
+   ],
+   "headline": "Drone barrage hits Dnipro, Bila Tserkva and Kremenchuk",
+   "place": "UKRAINE",
+   "tag": "War"
+  },
+  {
+   "body": "A second large shock and dozens of aftershocks shattered glass at LAX and forced a Delta jet to abort landing.",
+   "color": [
+    96,
+    200,
+    250
+   ],
+   "headline": "Magnitude-5.0 quake off Manhattan Beach rattles LA",
+   "place": "SOUTHERN CALIFORNIA, US",
+   "tag": "Quake"
+  },
+  {
+   "body": "Adobe Analytics: shoppers snapped up toys and AI-powered gadgets and stocked up on essentials amid inflation.",
+   "color": [
+    105,
+    219,
+    124
+   ],
+   "headline": "Black Friday online spend jumps 11% to a record $13.1B",
+   "place": "UNITED STATES",
+   "tag": "Business"
+  },
+  {
+   "body": "Callum Wilson scored two first-half goals as Brentford routed Manchester United on Pochettino's home debut.",
+   "color": [
+    190,
+    140,
+    255
+   ],
+   "headline": "Brentford thrash Man United 4-0 on Pochettino's home debut",
+   "place": "MANCHESTER, ENGLAND",
+   "tag": "Sport"
+  }
+ ],
+ "weekday": "Saturday"
+}
