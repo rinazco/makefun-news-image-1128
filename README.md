@@ -29,14 +29,15 @@ The Hear's global news archive for that day):
 ## Run it
 
 ```sh
-python3 main.py            # writes $MAKEFUN_OUTPUT_DIR/entry.png (default /output)
+node main.ts               # writes $MAKEFUN_OUTPUT_DIR/entry.png (default /output)
 ```
 
-`main.py` uses only the Python standard library and no network. There is no
+`main.ts` uses only the Node standard library and no network. There is no
 image asset in this repository: the program **draws the poster itself at
 runtime** — a hand-defined 5×7 bitmap font, a measured panel layout and a
-minimal PNG encoder are all in `main.py`, and the day's stories are Python
-literals in the same file. The output is byte-identical on every run.
+minimal PNG encoder are all in `main.ts`, and the day's stories are
+TypeScript literals in the same file. The output is byte-identical on
+every run.
 
 ## License
 
